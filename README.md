@@ -22,7 +22,7 @@ Para funcionar, o **Open VisualPhone** precisa dos seguintes binários no mesmo 
 
 ## 🚀 Como usar
 
-1. Baixe a última [Release](https://github.com/seu-usuario/open-visualphone/releases).
+1. Baixe a última [Release](https://github.com/juscelinoscooby/OpenVisualPhone/releases).
 2. Extraia o conteúdo em uma pasta.
 3. Ative a **Depuração USB** no seu celular Android.
 4. Execute o `open_visualphone.exe`.
